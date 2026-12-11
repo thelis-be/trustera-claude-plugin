@@ -1,0 +1,14 @@
+{
+  "name": "trustera",
+  "displayName": "Trustera",
+  "version": "1.0.0",
+  "description": "Check how reliable a company is from Claude: official register data, annual accounts, an explainable reliability score, legal events, sanctions screening, and your Trustera watch list and alerts.",
+  "author": {
+    "name": "Thelis",
+    "url": "https://trustera-insights.com"
+  },
+  "homepage": "https://trustera-insights.com",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": ["due-diligence", "kyb", "company-data", "credit-risk", "sanctions", "compliance", "suppliers"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trustera": {
+      "type": "http",
+      "url": "https://trustera-insights.com/mcp"
+    }
+  }
+}
