@@ -1,3 +1,5 @@
+<img src="./assets/icon.png" alt="Trustera logo" width="96" height="96">
+
 # Trustera for Claude
 
 Check how reliable a company is without leaving Claude. Trustera assesses companies from the official sources of their country (business registers, filed annual accounts, official gazettes) and from sanctions and warnings lists (EU, UN, OFAC, FSMA, AMF, ESMA).

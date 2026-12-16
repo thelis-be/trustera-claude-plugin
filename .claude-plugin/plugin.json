@@ -9,6 +9,6 @@
   },
   "homepage": "https://trustera-insights.com",
   "license": "MIT",
-  "icon": "assets/icon.png",
+  "icon": "./assets/icon.png",
   "keywords": ["due-diligence", "kyb", "company-data", "credit-risk", "sanctions", "compliance", "suppliers"]
 }
