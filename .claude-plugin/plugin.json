@@ -9,6 +9,7 @@
   },
   "homepage": "https://trustera-insights.com",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://trustera-insights.com/en/legal/privacy",
   "keywords": ["due-diligence", "kyb", "company-data", "credit-risk", "sanctions", "compliance", "suppliers"]
 }

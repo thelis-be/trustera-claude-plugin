@@ -1,4 +1,4 @@
-<img src="./assets/icon.png" alt="Trustera logo" width="96" height="96">
+<img src="./.claude-plugin/icon.png" alt="Trustera logo" width="96" height="96">
 
 # Trustera for Claude
 
